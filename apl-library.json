@@ -1,0 +1,20 @@
+{
+  "name": "queryset_sequence",
+  "package": "django-querysetsequence",
+  "version": "1.0.0",
+  "title": "مكتبة queryset_sequence للغة APL",
+  "description": "مكتبة queryset_sequence للغة APL. كلمات عربية للغة APL تلف حزمة queryset_sequence.",
+  "entry": "queryset_sequence_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-querysetsequence"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "queryset_sequence"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-queryset_sequence"
+}
